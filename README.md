@@ -1,12 +1,12 @@
 # The Tensor–Fourier Curse in Modern Algebraic Cryptography: Monomial Dowling–Bell Rigidity, Borel-Compressed Tensor-Lifting, The Pairing–Cyclotomic Smoothness Paradox, hashsma.sh Time–Space Complexity Reversal, Minkowski Dual-Lattice Scaling, and Universal 9-Field Irreducible Silicon
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25639445.svg)](https://doi.org/10.5281/zenodo.25639445)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25640651.svg)](https://doi.org/10.5281/zenodo.25640651)
 
 *Author: Randy Kawka (December 2026 — Expanded Unified & hashsma.sh Edition)*
 
-**Zenodo Record:** https://zenodo.org/records/25639445  
-**DOI:** `10.5281/zenodo.25639445`  
-**Direct PDF Download:** https://zenodo.org/records/25639445/files/The_Tensor-Fourier_Curse_Fixed.pdf?download=1
+**Zenodo Record:** https://zenodo.org/records/25640651  
+**DOI:** `10.5281/zenodo.25640651`   (v2; Concept DOI for all versions: `10.5281/zenodo.25639444`; previous version v1: `10.5281/zenodo.25639445`)
+**Direct PDF Download:** https://zenodo.org/records/25640651/files/The_Tensor-Fourier_Curse_v2.pdf?download=1
 
 ---
 
@@ -65,7 +65,8 @@ python3 verify_all.py
 
 ## Repository Contents
 
-* `The_Tensor-Fourier_Curse_Fixed.pdf` — December 2026 Expanded Unified & hashsma.sh Edition preprint ([direct Zenodo download](https://zenodo.org/records/25639445/files/The_Tensor-Fourier_Curse_Fixed.pdf?download=1)).
+* `The_Tensor-Fourier_Curse_v2.pdf` – 21-page v2 PDF with verified witness & erratum addendum ([direct Zenodo download](https://zenodo.org/records/25640651/files/The_Tensor-Fourier_Curse_v2.pdf?download=1)).
+* `The_Tensor-Fourier_Curse_Fixed.pdf` – December 2026 Expanded Unified & hashsma.sh Edition preprint (v1, [direct Zenodo download](https://zenodo.org/records/25639445/files/The_Tensor-Fourier_Curse_Fixed.pdf?download=1)).
 * `The_Tensor-Fourier_Curse_in_Modern_Algebraic_Cryptography.pdf` — Earlier paper (20 pages, Revised Edition).
 * `verify_all.py` — Standalone bit-exact verification suite.
 * `README.md` — Documentation and quickstart guide.
@@ -80,8 +81,9 @@ python3 verify_all.py
   title        = {The Tensor--Fourier Curse in Modern Algebraic Cryptography: Monomial Dowling--Bell Rigidity, Borel-Compressed Tensor-Lifting, The Pairing--Cyclotomic Smoothness Paradox, hashsma.sh Time--Space Complexity Reversal, Minkowski Dual-Lattice Scaling, and Universal 9-Field Irreducible Silicon},
   year         = {2026},
   month        = dec,
-  doi          = {10.5281/zenodo.25639445},
-  url          = {https://zenodo.org/records/25639445},
+  version      = {v2},
+  doi          = {10.5281/zenodo.25640651},
+  url          = {https://zenodo.org/records/25640651},
   howpublished = {Zenodo / IACR Cryptology ePrint Archive Preprint}
 }
 ```
