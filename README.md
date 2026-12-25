@@ -1,14 +1,22 @@
-# The Tensor–Fourier Curse in Modern Algebraic Cryptography
+# The Tensor–Fourier Curse in Modern Algebraic Cryptography: Monomial Dowling–Bell Rigidity, Borel-Compressed Tensor-Lifting, The Pairing–Cyclotomic Smoothness Paradox, hashsma.sh Time–Space Complexity Reversal, Minkowski Dual-Lattice Scaling, and Universal 9-Field Irreducible Silicon
 
-**Full-External-Round Collapse, Adjugate Noise-Shield Failure, Planted Trapdoors, and Universal 7-Field Irreducible Silicon**
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25639445.svg)](https://doi.org/10.5281/zenodo.25639445)
 
-*Author: Randy Kawka (December 2026 — Revised Edition)*
+*Author: Randy Kawka (December 2026 — Expanded Unified & hashsma.sh Edition)*
+
+**Zenodo Record:** https://zenodo.org/records/25639445  
+**DOI:** `10.5281/zenodo.25639445`  
+**Direct PDF Download:** https://zenodo.org/records/25639445/files/The_Tensor-Fourier_Curse_Fixed.pdf?download=1
 
 ---
 
 ## Overview
 
 This repository accompanies **The Tensor–Fourier Curse in Modern Algebraic Cryptography**, a unified algebraic-geometric cryptanalysis and structural remediation framework spanning Zero-Knowledge (ZK) hash permutations, Fully Homomorphic Encryption (FHE) CKKS transciphering ciphers, Post-Quantum Cryptography (PQC) digital-identity primitives, Prime-Field MPC, Custom Cryptographic Silicon (ASICs), and Supply-Chain Security.
+
+### Key Highlights (December 2026 Expanded Unified & hashsma.sh Edition)
+* **Section 6 — `hashsma.sh` Time–Space Complexity Reversal:** Establishes the Universal Two-Full-Round Bijective Cusp Law $m_{\text{cusp}}(t, k) = \lfloor (t - k)/(k + 1) \rfloor$, advances the Zcash Orchard `P128Pow5T3` analytical collision frontier from $r = 9$ to $r = 22$ partial rounds with $S_{TM}(22) = 125.54 < 126.99$, and provides the Bilateral Kalman–Vandermonde resolution of the EF 2026 open problem via the 18-addition, 0-multiplier Pascal–companion matrix $M_{I,\text{cyc}}$ with polynomial $x^{15} - x + 2$ and rank $15/15$.
+* **Section 10 — Universal 9-Field Multiplier-Free Shift-Add Irreducible MDS Silicon Suite ($M_3^{U9}, M_4^{U9}$):** Introduces $M_3^{U9}$ and $M_4^{U9}$ requiring 8 and 16 column-CSE additions respectively, zero general multipliers, and achieving $\mathbb{F}_p$-irreducibility across all nine prime fields including Pallas and Vesta.
 
 ### Safety & Ecosystem Triage
 * **Unaffected:** Classical and NIST post-quantum standards (AES, ChaCha20, SHA-256, SHA-3/Keccak-256, BLAKE3, ECDSA, Ed25519, ML-KEM, ML-DSA, SLH-DSA) and **live mainnet funds are completely unaffected**.
@@ -46,7 +54,8 @@ python3 verify_all.py
 
 ## Repository Contents
 
-* `The_Tensor-Fourier_Curse_in_Modern_Algebraic_Cryptography.pdf` — Full paper (20 pages, Revised Edition).
+* `The_Tensor-Fourier_Curse_Fixed.pdf` — December 2026 Expanded Unified & hashsma.sh Edition preprint ([direct Zenodo download](https://zenodo.org/records/25639445/files/The_Tensor-Fourier_Curse_Fixed.pdf?download=1)).
+* `The_Tensor-Fourier_Curse_in_Modern_Algebraic_Cryptography.pdf` — Earlier paper (20 pages, Revised Edition).
 * `verify_all.py` — Standalone bit-exact verification suite.
 * `README.md` — Documentation and quickstart guide.
 
@@ -57,10 +66,12 @@ python3 verify_all.py
 ```bibtex
 @misc{kawka2026tensorfourier,
   author       = {Randy Kawka},
-  title        = {The Tensor--Fourier Curse in Modern Algebraic Cryptography: Full-External-Round Collapse, Adjugate Noise-Shield Failure, Planted Trapdoors, and Universal 7-Field Irreducible Silicon},
+  title        = {The Tensor--Fourier Curse in Modern Algebraic Cryptography: Monomial Dowling--Bell Rigidity, Borel-Compressed Tensor-Lifting, The Pairing--Cyclotomic Smoothness Paradox, hashsma.sh Time--Space Complexity Reversal, Minkowski Dual-Lattice Scaling, and Universal 9-Field Irreducible Silicon},
   year         = {2026},
   month        = dec,
-  howpublished = {IACR Cryptology ePrint Archive / Preprint}
+  doi          = {10.5281/zenodo.25639445},
+  url          = {https://zenodo.org/records/25639445},
+  howpublished = {Zenodo / IACR Cryptology ePrint Archive Preprint}
 }
 ```
 
